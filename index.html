@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>ระบบกองทุนสวัสดิการโรงเรียนราชสีมาวิทยาลัย</title>
+  <meta name="description" content="ตรวจสอบทุนเรือนหุ้น เงินปันผล เฉลี่ยคืน และยอดเงินกู้ของสมาชิก ผ่านบัญชี Google Workspace ของโรงเรียน">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="ระบบกองทุนสวัสดิการโรงเรียนราชสีมาวิทยาลัย">
+  <meta property="og:description" content="ตรวจสอบทุนเรือนหุ้น เงินปันผล เฉลี่ยคืน และยอดเงินกู้ของสมาชิก ผ่านบัญชี Google Workspace ของโรงเรียน">
+  <meta name="referrer" content="no-referrer">
+  <style>
+    :root{font-family:system-ui,"Noto Sans Thai",Tahoma,sans-serif;color:#2d2722;background:#fbf7f2;color-scheme:light}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;line-height:1.6}
+    header{background:#fff;border-bottom:1px solid #ebdfd3}
+    .brand{max-width:1000px;margin:auto;padding:17px 24px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:720}
+    .mark{display:grid;place-items:center;border:1px solid #e8b08e;border-radius:13px;background:#fff4ec;color:#b83e0a;width:46px;height:46px;font-weight:850;letter-spacing:-.06em;font-size:23px;flex:none}
+    main{max-width:1000px;margin:0 auto;padding:48px 24px 42px}
+    .hero{display:grid;grid-template-columns:1fr .8fr;overflow:hidden;border-radius:26px;background:#fff;box-shadow:0 18px 58px #77431d14;border:1px solid #eadfd4}
+    .intro{padding:54px 42px;background:linear-gradient(145deg,#922f08,#c4470b 64%,#e46222);color:white;position:relative;overflow:hidden}
+    .intro:after{content:"";position:absolute;right:-150px;bottom:-220px;width:430px;height:430px;border:55px solid #fff1;border-radius:50%;pointer-events:none}
+    .intro>*{position:relative;z-index:1}.eyebrow{font-size:15px;font-weight:650;color:#fff2e5;margin:0 0 15px}.intro h1{font-size:clamp(27px,4.4vw,42px);line-height:1.32;letter-spacing:-.026em;margin:0 0 22px}.intro h1 span{font-size:.74em;display:block;margin-top:8px;line-height:1.45;font-weight:650}
+    .intro p{margin:0;color:#fff7f0;font-size:15px;max-width:34ch}
+    .access{padding:45px 32px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+    .access h2{font-size:24px;margin:0 0 8px;line-height:1.35}.access p{margin:0 0 24px;color:#675e56;font-size:14px}
+    .button{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 13px;background:#c64a0d;border-radius:12px;color:white;font-size:16px;font-weight:750;text-decoration:none;text-align:center;box-shadow:0 6px 14px #c64a0d23}.button:hover{background:#a83906}.button:focus-visible{outline:3px solid #3269c9;outline-offset:4px}
+    .privacy{display:flex;gap:9px;align-items:flex-start;border-top:1px solid #eee5dd;margin-top:22px;padding-top:16px;font-size:12px;color:#6e6359}.privacy .lock{font-size:15px;flex:none}
+    .hint{margin-top:16px;color:#74675d;font-size:12px}.config{margin-top:14px;border-radius:9px;padding:10px;background:#fff4d8;color:#80520f;font-size:13px}
+    footer{text-align:center;color:#71665d;font-size:12px;padding:0 16px 28px}
+    @media(max-width:720px){main{padding:22px 16px 30px}.brand{padding:13px 16px}.hero{grid-template-columns:1fr;border-radius:19px}.intro{padding:34px 25px}.access{padding:28px 24px}.intro h1{font-size:30px;margin-bottom:14px}.access h2{font-size:22px}}
+  </style>
+</head>
+<body>
+  <header><div class="brand"><div class="mark" aria-hidden="true">RS</div>กองทุนสวัสดิการโรงเรียนราชสีมาวิทยาลัย</div></header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">RS Welfare Fund</p>
+        <h1 id="page-title">ระบบกองทุนสวัสดิการ<span>โรงเรียนราชสีมาวิทยาลัย</span></h1>
+        <p>ตรวจสอบทุนเรือนหุ้น เงินปันผล เฉลี่ยคืน และข้อมูลเงินกู้ของสมาชิก</p>
+      </div>
+      <div class="access">
+        <h2>ตรวจสอบข้อมูลสมาชิก</h2>
+        <p>ใช้บัญชี Google Workspace ของโรงเรียนเพื่อเข้าสู่ระบบและดูข้อมูลของตนเอง</p>
+        <!-- แก้เฉพาะค่าภายใน href เป็น Web app URL จริงที่ลงท้ายด้วย /exec -->
+        <a class="button" id="portal" href="https://script.google.com/a/macros/rajsima.ac.th/s/AKfycbz8gvTyhaTg83oeGv3whulOg4bS1NVxp0EGarRkvWWjo9GpromaN3UajMFuCn7ogI-0/exec">ตรวจสอบข้อมูลของฉัน <span aria-hidden="true">→</span></a>
+        <div class="config" id="config" hidden>ยังไม่ได้ตั้งค่าลิงก์เว็บแอป กรุณาติดต่อผู้ดูแลระบบ</div>
+        <div class="privacy"><span class="lock" aria-hidden="true">🔒</span><span>ข้อมูลส่วนบุคคลแสดงหลังจากยืนยันตัวตนในระบบกองทุนเท่านั้น</span></div>
+        <div class="hint">หากเปิดจาก LINE แล้วเข้าสู่ระบบไม่ได้ ให้เปิดหน้านี้ใน Chrome หรือ Safari</div>
+      </div>
+    </section>
+  </main>
+  <footer>กองทุนสวัสดิการ โรงเรียนราชสีมาวิทยาลัย</footer>
+  <script>
+    const link = document.getElementById("portal");
+    if (link.href.includes("REPLACE_WITH_DEPLOYMENT_ID")) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        document.getElementById("config").hidden = false;
+      });
+    }
+  </script>
+</body>
+</html>
